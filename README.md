@@ -11,6 +11,7 @@
 
 | Data | O que chegou | Onde |
 |---|---|---|
+| 12/12/2026 | Capa nova: o original e os personagens de IA lado a lado, com Claude + Muse | [`exemplo/capa.jpg`](exemplo/capa.jpg) |
 | 12/12/2026 | Correção: o Muse troca a pessoa no vídeo inteiro (inclusive de vários minutos), não só em clipes de 10 s | [`kit-ugc-ia/SKILL.md`](kit-ugc-ia/SKILL.md) |
 | 12/12/2026 | Primeira versão: rota grátis com o Muse (vídeo + foto + prompt), formato "eu, depois ela" com estalo de dedo, rota paga (Nano Banana 3 + Seedance 2.5) | [`kit-ugc-ia/SKILL.md`](kit-ugc-ia/SKILL.md) |
 

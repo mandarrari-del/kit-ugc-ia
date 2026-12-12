@@ -2,6 +2,9 @@
 
 Mais nova em cima.
 
+## 12/12/2026 · Capa nova
+- A capa mostra o vídeo original e os personagens de IA lado a lado, com Claude + Muse embaixo.
+
 ## 12/12/2026 · Vídeos longos no Muse
 - O Muse troca a pessoa no vídeo inteiro, inclusive vídeos de vários minutos. Tirei o limite de 10 s do roteiro, da gravação e da tabela de problemas.
 
