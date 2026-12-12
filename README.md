@@ -11,6 +11,7 @@
 
 | Data | O que chegou | Onde |
 |---|---|---|
+| 12/12/2026 | Correção: o Muse troca a pessoa no vídeo inteiro (inclusive de vários minutos), não só em clipes de 10 s | [`kit-ugc-ia/SKILL.md`](kit-ugc-ia/SKILL.md) |
 | 12/12/2026 | Primeira versão: rota grátis com o Muse (vídeo + foto + prompt), formato "eu, depois ela" com estalo de dedo, rota paga (Nano Banana 3 + Seedance 2.5) | [`kit-ugc-ia/SKILL.md`](kit-ugc-ia/SKILL.md) |
 
 Histórico completo em [NOVIDADES.md](NOVIDADES.md).
@@ -49,7 +50,7 @@ Histórico completo em [NOVIDADES.md](NOVIDADES.md).
 ## Bom saber
 
 - O Muse está liberado oficialmente nos EUA, Canadá, Reino Unido, Japão, Singapura e Austrália (dez/2026). Confira em muse.ai se já chegou no seu país.
-- "De graça" é dentro da cota semanal do plano grátis do Muse (uns 30 a 50 vídeos por semana, pelos testes publicados).
+- "De graça" é dentro da cota semanal do plano grátis do Muse (uns 30 a 50 clipes curtos por semana, pelos testes publicados; vídeos longos gastam mais da cota). O Muse troca a pessoa no vídeo inteiro, inclusive vídeos de vários minutos.
 - A personagem **apresenta**, não é cliente: nada de depoimento inventado nem promessa de resultado. Marque o anúncio como conteúdo de IA quando a plataforma pedir. Nunca use rosto ou voz de pessoa real sem autorização.
 
 ---

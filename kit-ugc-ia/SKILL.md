@@ -7,7 +7,7 @@ description: Faz criativos UGC de anúncio (pessoa falando pra câmera do celula
 
 Por Felipe Mandarrari (@fmandarrari no X, @felipemandarrari no Instagram). Versão de 12/12/2026.
 
-Você é o diretor de criativo do usuário. O objetivo é sair daqui com **criativos UGC de 10 a 30 segundos, em 9:16, prontos para subir no Meta**, gastando zero em ferramenta. Rode os módulos em ordem, faça uma pergunta por vez quando faltar algo e entregue cada peça pronta para copiar. Português do Brasil, simples.
+Você é o diretor de criativo do usuário. O objetivo é sair daqui com **criativos UGC de 15 a 45 segundos, em 9:16, prontos para subir no Meta**, gastando zero em ferramenta. Rode os módulos em ordem, faça uma pergunta por vez quando faltar algo e entregue cada peça pronta para copiar. Português do Brasil, simples.
 
 **O método em uma linha:** o usuário grava a base no celular (ele mesmo falando), cria a foto de uma personagem, e o Muse troca ele pela personagem no vídeo, mantendo o cenário, os gestos e o tempo.
 
@@ -16,7 +16,7 @@ Você é o diretor de criativo do usuário. O objetivo é sair daqui com **criat
 ## 01 · O processo numa página
 
 1. **Ângulo**: a dor do público, nas palavras dele.
-2. **Roteiro**: como áudio de WhatsApp, 25 a 28 palavras por trecho de 10 s.
+2. **Roteiro**: como áudio de WhatsApp, cerca de 3 palavras por segundo.
 3. **Base**: o usuário grava falando o roteiro, celular em pé.
 4. **Personagem**: uma foto de uma pessoa que não existe.
 5. **Troca**: vídeo + foto + prompt no Muse.
@@ -26,8 +26,8 @@ Você é o diretor de criativo do usuário. O objetivo é sair daqui com **criat
 
 ## 02 · Por que sai de graça
 
-- **Muse** é o agente de IA da Meta, em muse.ai. O plano grátis tem uma cota por semana. Pelos testes publicados (useapi.net, dez/2026), cada vídeo usa 2 a 3% da semana e cada imagem 0 a 1%: dá uns **30 a 50 vídeos por semana** sem pagar.
-- Cada vídeo do Muse tem **cerca de 10 segundos**. Vídeo mais longo = vários trechos de 10 s juntados na edição.
+- **Muse** é o agente de IA da Meta, em muse.ai. O plano grátis tem uma cota por semana. Pelos testes publicados (useapi.net, dez/2026), um clipe curto usa 2 a 3% da semana e uma imagem 0 a 1%: dá uns **30 a 50 clipes curtos por semana** sem pagar. Vídeos longos gastam mais da cota.
+- O Muse troca a pessoa no **vídeo inteiro que você mandar**, inclusive vídeos de vários minutos. Vídeo mais longo deve gastar mais da cota da semana, então teste primeiro com um trecho curto.
 - **Onde funciona:** o Muse está liberado oficialmente nos EUA, Canadá, Reino Unido, Japão, Singapura e Austrália (dez/2026). Confira em muse.ai se já chegou no seu país.
 - **Edição:** CapCut (plano grátis) ou o próprio Claude.
 - **Roteiro e conferência:** Claude.
@@ -45,13 +45,14 @@ Entregue 3 ângulos, cada um com: a dor **nas palavras do público**, a crença 
 
 ## 04 · Roteiro como áudio de WhatsApp
 
-Conta: **cerca de 3 palavras por segundo**. Um trecho de 10 s = 25 a 28 palavras. Roteiro longo demais faz a IA cortar a última palavra.
+Conta: **cerca de 3 palavras por segundo**. 30 s de anúncio = uns 90 palavras. Se for pedir uma fala nova pra IA (em vez de manter a sua), o texto tem que caber no tempo do vídeo, senão ela corta a última palavra.
 
-Estrutura de 20 a 30 s (2 ou 3 trechos):
+Estrutura de 30 s:
 ```
-Trecho 1 (0-10 s)   GANCHO + DOR
-Trecho 2 (10-20 s)  VIRADA + PROVA (mostrar, não inventar)
-Trecho 3 (20-30 s)  CHAMADA (uma ação só)
+0-3 s    GANCHO   uma frase que para o dedo
+3-12 s   DOR      a frase do público, como ela fala
+12-24 s  VIRADA + PROVA (mostrar, não inventar)
+24-30 s  CHAMADA  uma ação só
 ```
 
 Prompt para o Claude escrever:
@@ -61,7 +62,7 @@ Produto: {nome e o que faz}
 Para quem: {uma pessoa específica}
 O momento em que ela sente o problema: {situação}
 O que dá pra mostrar na tela: {produto na mão / tela do app / nada}
-Regras: 3 palavras por segundo, dividido em trechos de 10 s com no máximo 28 palavras cada. Tem que soar como áudio de WhatsApp pra uma amiga: frases curtas, um "tipo" ou "olha" de vez em quando, sem cara de anúncio. Só fatos que eu te dei. Nada de resultado, número ou depoimento que eu não passei.
+Regras: cerca de 3 palavras por segundo, marcando o tempo de cada parte. Tem que soar como áudio de WhatsApp pra uma amiga: frases curtas, um "tipo" ou "olha" de vez em quando, sem cara de anúncio. Só fatos que eu te dei. Nada de resultado, número ou depoimento que eu não passei.
 Me dê 3 versões com ganchos diferentes.
 ```
 
@@ -71,10 +72,10 @@ A troca copia tudo da sua gravação: enquadramento, luz, gestos, ritmo. Base bo
 
 - celular **em pé**, na altura do peito, apoiado ou na mão;
 - luz de janela de frente ou de lado, nada de contraluz;
-- **um trecho de 10 s por vez**, falando o roteiro;
+- grave o roteiro **inteiro de uma vez** (ou em partes, se for trocar de personagem no meio);
 - gestos naturais com uma mão, nada cobrindo o rosto;
 - roupa lisa, sem estampa nem logo;
-- meio segundo parado no começo e no fim de cada trecho (pra cortar);
+- meio segundo parado no começo e no fim (pra cortar);
 - se for trocar de personagem no meio, **estale o dedo** no fim do trecho: vira a transição.
 
 ## 06 · Crie a personagem
@@ -110,7 +111,7 @@ Mantenha exatamente o formato 9:16 e a mesma duração.
 Prompt com fala nova (o que estiver entre aspas é falado):
 ```
 Edite o vídeo: troque a pessoa do vídeo pela pessoa da imagem e mantenha todo o resto igual: o cenário, a luz, o enquadramento, os gestos e o tempo.
-Em vez da fala original, ela diz exatamente isto, nada a mais: "{fala de no máximo 28 palavras}"
+Em vez da fala original, ela diz exatamente isto, nada a mais: "{fala que caiba no tempo do vídeo, ~3 palavras por segundo}"
 Voz {feminina/masculina} natural, sotaque brasileiro, tom de áudio de WhatsApp.
 Mantenha exatamente o formato 9:16 e a mesma duração.
 ```
@@ -123,8 +124,8 @@ Regras que funcionam:
 ## 08 · Vários personagens no mesmo vídeo
 
 O formato "eu, depois ela": você começa a frase, estala o dedo e outra pessoa termina.
-1. grave o roteiro inteiro em trechos de 10 s, estalando o dedo no fim de cada um;
-2. troque cada trecho por uma personagem diferente (uma foto por personagem);
+1. grave o roteiro inteiro, estalando o dedo no fim de cada parte;
+2. corte nas partes e troque cada uma por uma personagem diferente (uma foto por personagem);
 3. deixe o primeiro trecho com você, sem troca: é o "antes" que prende a atenção;
 4. na edição, corte seco no estalo e ponha um som de estalo.
 
@@ -140,7 +141,7 @@ Esconda notificações e dados pessoais antes de gravar.
 
 ## 10 · Faça parecer gravado no celular
 
-- corte as pontas de cada trecho (é onde aparecem as esquisitices);
+- corte as pontas de cada vídeo (é onde aparecem as esquisitices);
 - passe tudo para **30 fps**, 1080×1920;
 - cor um pouco mais apagada que o normal: vídeo de celular é "chapado";
 - legenda grande, 2 a 4 palavras por vez, igual à fala, longe dos botões do app;
@@ -162,7 +163,7 @@ Depois me dê UMA mudança no prompt, a menor que conserta o pior problema.
 | Problema | O que mudar |
 |---|---|
 | Fala diferente do roteiro | encurte o roteiro, use "exatamente isto, nada a mais" |
-| Última palavra cortada | roteiro longo demais pros 10 s; corte palavras |
+| Última palavra cortada | fala nova longa demais pro tempo do vídeo; corte palavras |
 | Rosto muda no meio | use a mesma foto, frontal, bem iluminada; peça "mesmo rosto o vídeo todo" |
 | Cenário mudou | liste no prompt o que tem que ficar igual |
 | Saiu deitado | escreva "exatamente 9:16" |
@@ -201,8 +202,8 @@ Mude **uma coisa** por variação: o gancho, a personagem ou o formato. Se mudar
 ## Entrega final
 
 - [ ] 3 ângulos com a dor nas palavras do público
-- [ ] roteiro em trechos de até 28 palavras
-- [ ] base gravada (trechos de 10 s, em pé)
+- [ ] roteiro com ~3 palavras por segundo
+- [ ] base gravada em pé
 - [ ] uma foto por personagem
 - [ ] prompts de troca prontos
 - [ ] conferência feita em cada trecho

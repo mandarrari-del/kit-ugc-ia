@@ -2,6 +2,9 @@
 
 Mais nova em cima.
 
+## 12/12/2026 · Vídeos longos no Muse
+- O Muse troca a pessoa no vídeo inteiro, inclusive vídeos de vários minutos. Tirei o limite de 10 s do roteiro, da gravação e da tabela de problemas.
+
 ## 12/12/2026 · Primeira versão
 - Skill `kit-ugc-ia` com 15 módulos.
 - Rota grátis: grava a base, cria a personagem e troca no Muse da Meta (vídeo + foto + prompt).
