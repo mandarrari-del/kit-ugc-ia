@@ -1,6 +1,6 @@
 # Kit UGC de IA · criativo de graça, sem pagar ferramenta
 
-![Antes e depois: eu gravei, a IA trocou a pessoa](exemplo/capa.jpg)
+![Antes e depois: eu gravei, a IA trocou a pessoa](exemplo/capa-personagens.jpg)
 
 **Você grava no celular, a IA troca você por uma personagem que não existe**, mantendo o cenário, os gestos e o tempo. Uma skill para o Claude com 15 módulos e todos os prompts prontos: roteiro, personagem, troca no Muse da Meta, conferência, edição e o caminho até a venda.
 
@@ -11,7 +11,7 @@
 
 | Data | O que chegou | Onde |
 |---|---|---|
-| 12/12/2026 | Capa nova: o original e os personagens de IA lado a lado, com Claude + Muse | [`exemplo/capa.jpg`](exemplo/capa.jpg) |
+| 12/12/2026 | Capa nova: o original e os personagens de IA lado a lado, com Claude + Muse | [`exemplo/capa-personagens.jpg`](exemplo/capa-personagens.jpg) |
 | 12/12/2026 | Correção: o Muse troca a pessoa no vídeo inteiro (inclusive de vários minutos), não só em clipes de 10 s | [`kit-ugc-ia/SKILL.md`](kit-ugc-ia/SKILL.md) |
 | 12/12/2026 | Primeira versão: rota grátis com o Muse (vídeo + foto + prompt), formato "eu, depois ela" com estalo de dedo, rota paga (Nano Banana 3 + Seedance 2.5) | [`kit-ugc-ia/SKILL.md`](kit-ugc-ia/SKILL.md) |
 
