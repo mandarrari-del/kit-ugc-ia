@@ -2,6 +2,10 @@
 
 Mais nova em cima.
 
+## 12/12/2026 · Trocas no estalo de dedo
+- Módulo 08 ganhou o prompt para o Muse fazer as trocas sozinho num vídeo só: você → personagem 1 → personagem 2 → você, com os tempos marcados.
+- O prompt pede para manter rosto, cabelo, roupa, acessórios e o carisma da personagem do começo ao fim do trecho dela.
+
 ## 12/12/2026 · Capa nova
 - A capa mostra o vídeo original e os personagens de IA lado a lado, com Claude + Muse embaixo.
 

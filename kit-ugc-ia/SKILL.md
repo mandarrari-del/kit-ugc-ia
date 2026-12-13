@@ -129,6 +129,22 @@ O formato "eu, depois ela": você começa a frase, estala o dedo e outra pessoa 
 3. deixe o primeiro trecho com você, sem troca: é o "antes" que prende a atenção;
 4. na edição, corte seco no estalo e ponha um som de estalo.
 
+Prompt para o Muse fazer as trocas sozinho num vídeo só (mande o vídeo + a foto de cada personagem, na ordem):
+```
+Edite o vídeo usando as imagens: imagem 1 = personagem 1, imagem 2 = personagem 2.
+Linha do tempo:
+- de 0:00 até o estalo de dedo ({0:09}): mantenha a pessoa original, sem nenhuma mudança;
+- no estalo de dedo ({0:09}): corte seco para a personagem 1, que continua o vídeo até {0:18};
+- em {0:18}: corte seco para a personagem 2, que continua até {0:28};
+- em {0:28}: volte para a pessoa original, exatamente como ela está no vídeo, até o fim.
+Copie cada personagem da imagem com fidelidade e mantenha ela igual do começo ao fim do trecho dela: rosto, formato do rosto, olhos, cabelo (cor, comprimento e penteado), tom de pele, idade, corpo, roupa (peça, cor e tecido) e acessórios. Mantenha também o jeito dela: expressão simpática, sorriso natural, olhar para a câmera, carisma e a energia de quem grava um vídeo para os seguidores.
+Mantenha todo o resto igual ao original: cenário, móveis, luz, enquadramento, movimento da câmera, gestos das mãos, objetos na mão e o tempo.
+Cada pessoa fala exatamente as mesmas palavras do vídeo original no trecho dela, com voz natural que combina com ela, sotaque brasileiro e boca sincronizada. Nos trechos da pessoa original, a voz dela não muda.
+Sem transição, sem efeito, sem brilho: só o corte seco nos tempos marcados.
+Mantenha exatamente o formato 9:16 e a mesma duração.
+```
+Se o Muse não respeitar os tempos (ou misturar as personagens), faça o caminho seguro: rode o vídeo inteiro uma vez para cada personagem com o prompt do módulo 07 (mais o parágrafo de "copie cada personagem com fidelidade" acima) e junte os trechos na edição, cortando nos mesmos tempos.
+
 Personagens que cobrem vários públicos: moça na cozinha (emagrecimento), motorista no carro (renda extra), senhora na sala (saúde 60+), rapaz na academia (fitness), infoprodutora no home office (negócio digital).
 
 ## 09 · Mostre a tela real
